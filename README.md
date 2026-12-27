@@ -32,28 +32,18 @@ Do not commit the raw dataset to this repository. Download it from Kaggle and pl
 
 ## Project outputs
 
-The complete portfolio package should contain:
+The repository currently contains the reproducible Python pipeline in `src/olist_analysis.py`, representative SQL queries in `sql/analysis_queries.sql`, the data dictionary, and the analysis notes. Add the notebook and Power BI file from Google Colab and Power BI when available.
 
 ```text
 olist-ecommerce-analytics/
 ├── README.md
-├── notebooks/
-│   └── olist_analysis.ipynb
-├── sql/
-│   ├── data_quality_checks.sql
-│   ├── sales_analysis.sql
-│   ├── customer_analysis.sql
-│   ├── delivery_analysis.sql
-│   └── seller_analysis.sql
-├── dashboard/
-│   ├── olist_ecommerce_analytics.pbix
-│   └── screenshots/
+├── requirements.txt
+├── src/olist_analysis.py
+├── sql/analysis_queries.sql
+├── data/README.md
 ├── data_dictionary.md
-└── docs/
-    └── analysis_notes.md
+└── docs/analysis_notes.md
 ```
-
-The notebook, SQL scripts, Power BI file, and dashboard screenshots should be added from the working Google Colab and Power BI files before describing the repository as fully reproducible.
 
 ## Analysis workflow
 
@@ -88,7 +78,7 @@ The dataset is historical and covers a defined observation period. Delivery perf
 
 1. Download the dataset from Kaggle.
 2. Place the CSV files in `data/raw/`.
-3. Open the notebook in Jupyter or Google Colab.
-4. Install the packages listed in `requirements.txt` when that file is added.
-5. Run the cleaning and analysis cells in order.
-6. Open the Power BI file after generating the KPI tables.
+3. Install dependencies with `pip install -r requirements.txt`.
+4. Run `python src/olist_analysis.py`.
+5. Find generated KPI tables in `data/processed/`.
+6. Open the Power BI file after importing the generated KPI tables.
