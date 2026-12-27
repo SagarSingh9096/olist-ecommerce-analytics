@@ -1,0 +1,15 @@
+# Raw and generated data
+/data/raw/
+/data/cleaned/
+*.zip
+
+# Local notebook state
+.ipynb_checkpoints/
+
+# Power BI local artifacts
+*.pbit
+*.tmp
+
+# Operating-system files
+.DS_Store
+Thumbs.db
