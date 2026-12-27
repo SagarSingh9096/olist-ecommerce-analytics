@@ -32,12 +32,13 @@ Do not commit the raw dataset to this repository. Download it from Kaggle and pl
 
 ## Project outputs
 
-The repository currently contains the reproducible Python pipeline in `src/olist_analysis.py`, representative SQL queries in `sql/analysis_queries.sql`, the data dictionary, and the analysis notes. Add the notebook and Power BI file from Google Colab and Power BI when available.
+The repository contains the original [Google Colab notebook](notebooks/01_data_inspection.ipynb), a reproducible Python pipeline in `src/olist_analysis.py`, representative SQL queries in `sql/analysis_queries.sql`, the data dictionary, and the analysis notes. Add the Power BI file from Power BI when available.
 
 ```text
 olist-ecommerce-analytics/
 ├── README.md
 ├── requirements.txt
+├── notebooks/01_data_inspection.ipynb
 ├── src/olist_analysis.py
 ├── sql/analysis_queries.sql
 ├── data/README.md
